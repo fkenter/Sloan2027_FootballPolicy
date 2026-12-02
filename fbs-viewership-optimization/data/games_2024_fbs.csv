@@ -1,0 +1,744 @@
+date_et,kickoff_et,Week,NumDay,Team1,Team2,tv,Network,medium,slot,conference_game,neutral_site,game_id
+2024-08-24,12:00,0,7,Georgia Tech,Florida State,True,ESPN,espn,morning,True,True,401635525
+2024-08-24,20:00,0,7,Nevada,SMU,False,,,,False,False,401643696
+2024-09-01,19:30,1,1,LSU,USC,True,ABC,broadcast,evening,False,True,401628334
+2024-09-02,19:30,1,2,Florida State,BC,True,ESPN,espn,evening,True,False,401634306
+2024-08-29,20:00,1,5,Jacksonville St.,C CAR,False,,,,False,False,401640998
+2024-08-29,20:00,1,5,Minnesota,North Carolina,True,FOX,broadcast,late,False,False,401628448
+2024-08-30,19:00,1,6,Oklahoma,Temple,True,ESPN,espn,evening,False,False,401628328
+2024-08-30,19:00,1,6,Michigan State,Florida Atlantic,True,BTN,cable_other,evening,False,False,401628453
+2024-08-30,21:00,1,6,Wisconsin,Western Michigan,True,FS1,cable_other,late,False,False,401628461
+2024-08-30,22:30,1,6,Stanford,TCU,True,ESPN,espn,late,False,False,401634300
+2024-08-31,12:00,1,7,Vanderbilt,Virginia Tech,True,ESPN,espn,morning,False,False,401628333
+2024-08-31,12:00,1,7,Pittsburgh,Kent State,True,ESPNU,cable_other,morning,False,False,401634305
+2024-08-31,12:00,1,7,Maryland,Connecticut,True,FS1,cable_other,morning,False,False,401628451
+2024-08-31,12:00,1,7,West Virginia,Penn State,True,FOX,broadcast,morning,False,False,401628457
+2024-08-31,12:00,1,7,Georgia,CLEM,True,ABC,broadcast,morning,False,True,401628323
+2024-08-31,15:30,1,7,FLA,Miami,True,ABC,broadcast,afternoon,False,False,401628322
+2024-08-31,15:30,1,7,Indiana,FIU,False,,,,False,False,401628449
+2024-08-31,15:30,1,7,Northwestern,Miami (Ohio),False,,,,False,True,401644683
+2024-08-31,15:30,1,7,UTSA,Kennesaw St.,False,,,,False,False,401641015
+2024-08-31,15:30,1,7,Ohio State,Akron,True,CBS,broadcast,afternoon,False,False,401628455
+2024-08-31,15:30,1,7,Nebraska,UTEP,True,FOX,broadcast,afternoon,False,False,401628454
+2024-08-31,15:30,1,7,Texas,Colorado St.,True,ESPN,espn,afternoon,False,False,401628331
+2024-08-31,15:30,1,7,Syracuse,Ohio,False,,,,False,False,401634304
+2024-08-31,15:30,1,7,UMASS,E. Michigan,False,,,,False,False,401629039
+2024-08-31,16:00,1,7,Georgia Southern,Boise,True,ESPNU,cable_other,afternoon,False,False,401643700
+2024-08-31,16:15,1,7,South Carolina,Old Dominion,False,,,,False,False,401628329
+2024-08-31,17:00,1,7,South Alabama,North Texas,False,,,,False,False,401643775
+2024-08-31,19:00,1,7,Rice,Sam Houston St.,False,,,,False,False,401641039
+2024-08-31,19:00,1,7,Houston,UNLV,True,FS1,cable_other,evening,False,False,401636611
+2024-08-31,19:00,1,7,TROY,Nevada,False,,,,False,False,401643701
+2024-08-31,19:00,1,7,ALA,Western Kentucky,True,ESPN,espn,evening,False,False,401628319
+2024-08-31,19:30,1,7,Michigan,Fresno State,True,NBC,broadcast,evening,False,False,401628452
+2024-08-31,19:30,1,7,Hawaii,UCLA,True,CBS,broadcast,evening,False,False,401628459
+2024-08-31,19:30,1,7,Texas A&M,Notre Dame,True,ABC,broadcast,evening,False,False,401628332
+2024-08-31,19:45,1,7,Kentucky,Southern Miss,False,,,,False,False,401628324
+2024-08-31,20:00,1,7,Charlotte,J. Madison,True,ESPNU,cable_other,evening,False,False,401643774
+2024-08-31,20:00,1,7,Georgia Tech,Georgia St.,False,,,,False,False,401634302
+2024-08-31,22:30,1,7,ARIZ,NM,True,ESPN,espn,late,False,False,401636608
+2024-08-31,22:30,1,7,Arizona St.,Wyoming,True,FS1,cable_other,late,False,False,401636609
+2024-09-06,19:00,2,6,SMU,BYU,True,ESPN2,cable_other,evening,False,False,401634765
+2024-09-06,21:00,2,6,Northwestern,Duke,True,FS1,cable_other,late,False,True,401635533
+2024-09-07,12:00,2,7,Rutgers,Akron,False,,,,False,False,401628471
+2024-09-07,12:00,2,7,Penn State,BGSU,False,,,,False,False,401628470
+2024-09-07,12:00,2,7,Florida Atlantic,Army,False,,,,True,False,401645323
+2024-09-07,12:00,2,7,TULANE,Kansas State,True,ESPN,espn,morning,False,False,401636616
+2024-09-07,12:00,2,7,CIN,Pittsburgh,True,ESPN2,cable_other,morning,False,False,401635538
+2024-09-07,12:00,2,7,Syracuse,Georgia Tech,False,,,,True,False,401635534
+2024-09-07,12:00,2,7,Oklahoma State,ARK,True,ABC,broadcast,morning,False,False,401628336
+2024-09-07,12:00,2,7,Michigan,Texas,True,FOX,broadcast,morning,False,False,401628347
+2024-09-07,12:00,2,7,Memphis,TROY,True,ESPNU,cable_other,morning,False,False,401643784
+2024-09-07,15:30,2,7,Utah,BAY,True,FOX,broadcast,afternoon,False,False,401636618
+2024-09-07,15:30,2,7,Notre Dame,Northern Illinois,True,NBC,broadcast,afternoon,False,False,401628977
+2024-09-07,15:30,2,7,Iowa,Iowa State,True,CBS,broadcast,afternoon,False,False,401628464
+2024-09-07,15:30,2,7,Toledo,UMASS,False,,,,False,False,401629040
+2024-09-07,15:30,2,7,Navy,Temple,False,,,,True,False,401645324
+2024-09-07,15:30,2,7,Kentucky,South Carolina,True,ABC,broadcast,afternoon,True,False,401628340
+2024-09-07,15:30,2,7,AUB,Cal,True,ESPN2,cable_other,afternoon,False,False,401628337
+2024-09-07,15:30,2,7,Maryland,Michigan State,False,,,,True,False,401628465
+2024-09-07,15:30,2,7,Washington,E. Michigan,False,,,,False,False,401628473
+2024-09-07,15:30,2,7,Louisville,Jacksonville St.,False,,,,False,False,401635535
+2024-09-07,15:30,2,7,North Carolina,Charlotte,False,,,,False,False,401635537
+2024-09-07,16:00,2,7,Texas State,UTSA,True,ESPNU,cable_other,afternoon,False,False,401643783
+2024-09-07,16:15,2,7,Mississippi,Middle Tennessee,False,,,,False,False,401628342
+2024-09-07,16:30,2,7,Virginia Tech,MARSHALL,True,CW,cable_other,afternoon,False,False,401635540
+2024-09-07,18:00,2,7,FIU,C. Mich.,False,,,,False,True,401640979
+2024-09-07,18:00,2,7,Old Dominion,ECU,False,,,,False,False,401643778
+2024-09-07,18:00,2,7,Ohio,South Alabama,False,,,,False,False,401643781
+2024-09-07,18:30,2,7,UCF,Sam Houston St.,False,,,,False,False,401636617
+2024-09-07,19:00,2,7,UL-Monroe,UAB,False,,,,False,False,401643780
+2024-09-07,19:00,2,7,AF,San Jose State,False,,,,True,False,401643705
+2024-09-07,19:00,2,7,Illinois,KANSAS,True,FS1,cable_other,evening,False,False,401628462
+2024-09-07,19:00,2,7,ALA,USF,True,ESPN,espn,evening,False,False,401628335
+2024-09-07,19:00,2,7,Kennesaw St.,UL-Lafayette,False,,,,False,False,401641016
+2024-09-07,19:00,2,7,Nevada,Georgia Southern,True,truTV,cable_other,evening,False,False,401643708
+2024-09-07,19:00,2,7,Missouri,BUF,False,,,,False,False,401628344
+2024-09-07,19:00,2,7,ARK ST,Tulsa,False,,,,False,False,401643779
+2024-09-07,19:00,2,7,Wake Forest,Virginia,True,ESPN2,cable_other,evening,True,False,401635639
+2024-09-07,19:30,2,7,N.C. State,Tennessee,True,ABC,broadcast,evening,False,True,401628346
+2024-09-07,19:30,2,7,Nebraska,Colorado,True,NBC,broadcast,evening,False,False,401628467
+2024-09-07,19:30,2,7,Ohio State,Western Michigan,True,BTN,cable_other,evening,False,False,401628468
+2024-09-07,19:45,2,7,Oklahoma,Houston,False,,,,False,False,401628345
+2024-09-07,20:00,2,7,CLEM,APP ST,False,,,,False,False,401635532
+2024-09-07,22:00,2,7,Washington State,Texas Tech,True,FOX,broadcast,late,False,False,401636859
+2024-09-07,22:00,2,7,Oregon,Boise,False,,,,False,False,401628469
+2024-09-07,22:15,2,7,N. Mexico St.,Liberty,True,ESPN2,cable_other,late,True,False,401640989
+2024-09-07,22:30,2,7,Arizona St.,Mississippi State,True,ESPN,espn,late,False,False,401628343
+2024-09-07,22:30,2,7,San Diego State,Oregon State,False,,,,False,False,401643709
+2024-09-07,23:00,2,7,USC,Utah State,True,BTN,cable_other,late,False,False,401628472
+2024-09-12,19:30,3,5,Texas State,Arizona St.,True,ESPN,espn,evening,False,False,401636867
+2024-09-13,19:00,3,6,KANSAS,UNLV,True,ESPN,espn,evening,False,True,401636863
+2024-09-13,20:00,3,6,Kansas State,ARIZ,True,FOX,broadcast,evening,False,False,401636864
+2024-09-14,12:00,3,7,Tulsa,Oklahoma State,True,ESPN2,cable_other,morning,False,False,401636869
+2024-09-14,12:00,3,7,Michigan,ARK ST,True,BTN,cable_other,morning,False,False,401628479
+2024-09-14,12:00,3,7,Florida State,Memphis,True,ESPN,espn,morning,False,False,401635542
+2024-09-14,12:00,3,7,Illinois,C. Mich.,False,,,,False,False,401628475
+2024-09-14,12:00,3,7,South Carolina,LSU,True,ABC,broadcast,morning,True,False,401628359
+2024-09-14,12:00,3,7,N.C. State,Louisiana Tech,False,,,,False,False,401635546
+2024-09-14,12:00,3,7,Wisconsin,ALA,True,FOX,broadcast,morning,False,False,401628350
+2024-09-14,12:00,3,7,Miami (Ohio),CIN,True,ESPNU,cable_other,morning,False,False,401636865
+2024-09-14,12:00,3,7,Texas Tech,North Texas,True,FS1,cable_other,morning,False,False,401636868
+2024-09-14,12:45,3,7,Missouri,BC,False,,,,False,False,401628357
+2024-09-14,13:00,3,7,BUF,UMASS,False,,,,False,False,401629041
+2024-09-14,14:00,3,7,Temple,C CAR,False,,,,False,False,401643786
+2024-09-14,15:30,3,7,Oregon State,Oregon,True,FOX,broadcast,afternoon,False,False,401628483
+2024-09-14,15:30,3,7,Pittsburgh,West Virginia,True,ESPN2,cable_other,afternoon,False,False,401635547
+2024-09-14,15:30,3,7,Miami,BALL,False,,,,False,False,401635544
+2024-09-14,15:30,3,7,Oklahoma,TULANE,True,ESPN,espn,afternoon,False,False,401628358
+2024-09-14,15:30,3,7,FLA,Texas A&M,True,ABC,broadcast,afternoon,True,False,401628353
+2024-09-14,15:30,3,7,Minnesota,Nevada,False,,,,False,False,401628481
+2024-09-14,15:30,3,7,Washington,Washington State,False,,,,False,True,401628484
+2024-09-14,15:30,3,7,Purdue,Notre Dame,True,CBS,broadcast,afternoon,False,False,401628978
+2024-09-14,16:00,3,7,Iowa,TROY,True,FS1,cable_other,afternoon,False,False,401628477
+2024-09-14,16:00,3,7,ECU,APP ST,True,ESPNU,cable_other,afternoon,False,False,401643785
+2024-09-14,16:15,3,7,ARK,UAB,False,,,,False,False,401628351
+2024-09-14,16:30,3,7,Utah State,Utah,False,,,,False,False,401636870
+2024-09-14,18:00,3,7,Liberty,UTEP,False,,,,True,False,401640990
+2024-09-14,18:00,3,7,Florida Atlantic,FIU,False,,,,False,False,401640980
+2024-09-14,18:00,3,7,Old Dominion,Virginia Tech,False,,,,False,False,401635548
+2024-09-14,18:00,3,7,Duke,Connecticut,False,,,,False,False,401629030
+2024-09-14,18:30,3,7,Wake Forest,Mississippi,True,CW,cable_other,evening,False,False,401628355
+2024-09-14,19:00,3,7,Georgia St.,Vanderbilt,False,,,,False,False,401628362
+2024-09-14,19:00,3,7,E. Michigan,Jacksonville St.,False,,,,False,False,401640999
+2024-09-14,19:00,3,7,Texas,UTSA,True,ESPN,espn,evening,False,False,401628361
+2024-09-14,19:00,3,7,San Jose State,Kennesaw St.,True,truTV,cable_other,evening,False,False,401641017
+2024-09-14,19:00,3,7,Middle Tennessee,Western Kentucky,False,,,,True,False,401641024
+2024-09-14,19:00,3,7,Southern Miss,USF,False,,,,False,False,401643789
+2024-09-14,19:00,3,7,Sam Houston St.,Hawaii,False,,,,False,False,401641040
+2024-09-14,19:30,3,7,Colorado St.,Colorado,True,CBS,broadcast,evening,False,False,401636861
+2024-09-14,19:30,3,7,BAY,AF,True,FS1,cable_other,evening,False,False,401636860
+2024-09-14,19:30,3,7,Mississippi State,Toledo,True,ESPNU,cable_other,evening,False,False,401628356
+2024-09-14,19:30,3,7,AUB,NM,True,ESPN2,cable_other,evening,False,False,401628352
+2024-09-14,19:30,3,7,UCLA,Indiana,True,NBC,broadcast,evening,True,False,401628476
+2024-09-14,19:30,3,7,TCU,UCF,True,FOX,broadcast,evening,True,False,401636866
+2024-09-14,19:30,3,7,Kentucky,Georgia,True,ABC,broadcast,evening,True,False,401628354
+2024-09-14,19:45,3,7,Tennessee,Kent State,False,,,,False,False,401628360
+2024-09-14,20:00,3,7,Virginia,Maryland,False,,,,False,False,401628478
+2024-09-14,20:00,3,7,Houston,Rice,False,,,,False,False,401636862
+2024-09-14,21:00,3,7,Wyoming,BYU,False,,,,False,False,401636871
+2024-09-14,22:30,3,7,Fresno State,N. Mexico St.,True,truTV,cable_other,late,False,False,401641033
+2024-09-14,22:30,3,7,Cal,San Diego State,True,ESPN,espn,late,False,False,401635541
+2024-09-19,19:30,4,5,APP ST,South Alabama,True,ESPN,espn,evening,True,False,401643790
+2024-09-20,19:30,4,6,Syracuse,Stanford,True,ESPN,espn,evening,True,False,401634766
+2024-09-20,20:00,4,6,Nebraska,Illinois,True,FOX,broadcast,evening,True,False,401628485
+2024-09-20,22:00,4,6,Washington State,San Jose State,True,CW,cable_other,late,False,False,401643714
+2024-09-21,12:00,4,7,Indiana,Charlotte,False,,,,False,False,401628486
+2024-09-21,12:00,4,7,Army,Rice,False,,,,True,False,401645328
+2024-09-21,12:00,4,7,Mississippi State,FLA,True,ESPN,espn,morning,True,False,401628367
+2024-09-21,12:00,4,7,UL-Lafayette,TULANE,True,ESPNU,cable_other,morning,False,False,401643791
+2024-09-21,12:00,4,7,CLEM,N.C. State,True,ABC,broadcast,morning,True,False,401635552
+2024-09-21,12:00,4,7,North Carolina,J. Madison,False,,,,False,False,401635556
+2024-09-21,12:00,4,7,CIN,Houston,True,FS1,cable_other,morning,True,False,401636873
+2024-09-21,12:00,4,7,Ohio State,MARSHALL,True,FOX,broadcast,morning,False,False,401628492
+2024-09-21,12:00,4,7,West Virginia,KANSAS,True,ESPN2,cable_other,morning,True,False,401636879
+2024-09-21,12:45,4,7,Kentucky,Ohio,False,,,,False,False,401628364
+2024-09-21,13:00,4,7,C. Mich.,BALL,False,,,,True,False,401644735
+2024-09-21,14:00,4,7,Temple,Utah State,False,,,,False,False,401643715
+2024-09-21,14:00,4,7,Iowa State,ARK ST,False,,,,False,False,401636875
+2024-09-21,14:00,4,7,C CAR,Virginia,False,,,,False,False,401635558
+2024-09-21,15:00,4,7,Jacksonville St.,Southern Miss,False,,,,False,False,401641000
+2024-09-21,15:30,4,7,Michigan,USC,True,CBS,broadcast,afternoon,True,False,401628489
+2024-09-21,15:30,4,7,Virginia Tech,Rutgers,False,,,,False,False,401628494
+2024-09-21,15:30,4,7,Penn State,Kent State,True,BTN,cable_other,afternoon,False,False,401628493
+2024-09-21,15:30,4,7,Northern Illinois,BUF,False,,,,True,False,401644736
+2024-09-21,15:30,4,7,LSU,UCLA,True,ABC,broadcast,afternoon,False,False,401628365
+2024-09-21,15:30,4,7,Texas Tech,Arizona St.,True,FS1,cable_other,afternoon,True,False,401636877
+2024-09-21,15:30,4,7,Notre Dame,Miami (Ohio),True,NBC,broadcast,afternoon,False,False,401628979
+2024-09-21,15:30,4,7,Louisville,Georgia Tech,True,ESPN2,cable_other,afternoon,True,False,401635554
+2024-09-21,15:30,4,7,AUB,ARK,True,ESPN,espn,afternoon,True,False,401628363
+2024-09-21,15:30,4,7,Navy,Memphis,False,,,,True,False,401645329
+2024-09-21,16:00,4,7,Oklahoma State,Utah,True,FOX,broadcast,afternoon,True,False,401636876
+2024-09-21,16:00,4,7,Middle Tennessee,Duke,True,ESPNU,cable_other,afternoon,False,False,401635553
+2024-09-21,16:15,4,7,Missouri,Vanderbilt,False,,,,True,False,401628368
+2024-09-21,17:00,4,7,Colorado St.,UTEP,True,truTV,cable_other,afternoon,False,False,401641028
+2024-09-21,17:00,4,7,SMU,TCU,True,CW,cable_other,afternoon,False,False,401635557
+2024-09-21,18:00,4,7,Liberty,ECU,False,,,,False,False,401640991
+2024-09-21,19:00,4,7,Connecticut,Florida Atlantic,False,,,,False,False,401629031
+2024-09-21,19:00,4,7,Louisiana Tech,Tulsa,False,,,,False,False,401641008
+2024-09-21,19:00,4,7,USF,Miami,True,ESPN,espn,evening,False,False,401635555
+2024-09-21,19:00,4,7,Washington,Northwestern,True,FS1,cable_other,evening,True,False,401628491
+2024-09-21,19:00,4,7,Florida State,Cal,True,ESPN2,cable_other,evening,True,False,401635551
+2024-09-21,19:00,4,7,Sam Houston St.,N. Mexico St.,False,,,,True,False,401641034
+2024-09-21,19:00,4,7,Western Kentucky,Toledo,False,,,,False,False,401641037
+2024-09-21,19:00,4,7,North Texas,Wyoming,False,,,,False,False,401643716
+2024-09-21,19:30,4,7,Minnesota,Iowa,True,NBC,broadcast,evening,True,False,401628487
+2024-09-21,19:30,4,7,Oklahoma,Tennessee,True,ABC,broadcast,evening,True,False,401628369
+2024-09-21,19:30,4,7,Texas A&M,BGSU,False,,,,False,False,401628372
+2024-09-21,19:30,4,7,South Carolina,Akron,True,ESPNU,cable_other,evening,False,False,401628370
+2024-09-21,19:45,4,7,Mississippi,Georgia Southern,False,,,,False,False,401628366
+2024-09-21,20:00,4,7,Texas,UL-Monroe,False,,,,False,False,401628371
+2024-09-21,20:00,4,7,Colorado,BAY,True,FOX,broadcast,evening,True,False,401636874
+2024-09-21,20:00,4,7,BC,Michigan State,False,,,,False,False,401628490
+2024-09-21,20:30,4,7,Oregon State,Purdue,True,CW,cable_other,evening,False,False,401643717
+2024-09-21,20:30,4,7,NM,Fresno State,True,truTV,cable_other,evening,True,False,401643711
+2024-09-21,22:30,4,7,BYU,Kansas State,True,ESPN,espn,late,True,False,401636872
+2024-09-26,19:30,5,5,Temple,Army,True,ESPN,espn,evening,True,False,401645331
+2024-09-27,19:30,5,6,Miami,Virginia Tech,True,ESPN,espn,evening,True,False,401634767
+2024-09-27,20:00,5,6,Rutgers,Washington,True,FOX,broadcast,evening,True,False,401628501
+2024-09-28,12:00,5,7,TULANE,USF,True,ESPNU,cable_other,morning,True,False,401645337
+2024-09-28,12:00,5,7,N.C. State,Northern Illinois,True,CW,cable_other,morning,False,False,401635564
+2024-09-28,12:00,5,7,Michigan,Minnesota,True,FOX,broadcast,morning,True,False,401628497
+2024-09-28,12:00,5,7,Connecticut,BUF,False,,,,False,False,401629032
+2024-09-28,12:00,5,7,Indiana,Maryland,True,BTN,cable_other,morning,True,False,401628496
+2024-09-28,12:00,5,7,Mississippi,Kentucky,True,ABC,broadcast,morning,True,False,401628377
+2024-09-28,12:00,5,7,Purdue,Nebraska,False,,,,True,False,401628499
+2024-09-28,12:00,5,7,UAB,Navy,True,ESPN2,cable_other,morning,True,False,401645332
+2024-09-28,12:00,5,7,BC,Western Kentucky,False,,,,False,False,401635560
+2024-09-28,12:00,5,7,BAY,BYU,True,FS1,cable_other,morning,True,False,401636880
+2024-09-28,12:00,5,7,Kansas State,Oklahoma State,True,ESPN,espn,morning,True,False,401636883
+2024-09-28,13:30,5,7,J. Madison,BALL,False,,,,False,False,401643793
+2024-09-28,15:00,5,7,Sam Houston St.,Texas State,False,,,,False,True,401641041
+2024-09-28,15:30,5,7,C. Mich.,San Diego State,False,,,,False,False,401643721
+2024-09-28,15:30,5,7,Kent State,E. Michigan,False,,,,True,False,401644739
+2024-09-28,15:30,5,7,KANSAS,TCU,False,,,,True,True,401636882
+2024-09-28,15:30,5,7,MARSHALL,Western Michigan,False,,,,False,False,401643794
+2024-09-28,15:30,5,7,Ohio,Akron,False,,,,True,False,401644738
+2024-09-28,15:30,5,7,Miami (Ohio),UMASS,False,,,,False,False,401629043
+2024-09-28,15:30,5,7,USC,Wisconsin,False,,,,True,False,401628502
+2024-09-28,15:30,5,7,UCF,Colorado,True,FOX,broadcast,afternoon,True,False,401636885
+2024-09-28,15:30,5,7,Notre Dame,Louisville,False,,,,False,False,401628980
+2024-09-28,15:30,5,7,UNLV,Fresno State,True,FS1,cable_other,afternoon,True,False,401643720
+2024-09-28,15:30,5,7,Texas A&M,ARK,True,ESPN,espn,afternoon,True,True,401628373
+2024-09-28,15:30,5,7,Wake Forest,UL-Lafayette,False,,,,False,False,401635659
+2024-09-28,15:30,5,7,Georgia St.,Georgia Southern,True,ESPNU,cable_other,afternoon,True,False,401643792
+2024-09-28,15:30,5,7,APP ST,Liberty,False,,,,False,False,401640992
+2024-09-28,15:30,5,7,AUB,Oklahoma,True,ABC,broadcast,afternoon,True,False,401628375
+2024-09-28,16:00,5,7,Duke,North Carolina,True,ESPN2,cable_other,afternoon,True,False,401635562
+2024-09-28,16:00,5,7,ECU,UTSA,False,,,,True,False,401645334
+2024-09-28,16:15,5,7,Texas,Mississippi State,False,,,,True,False,401628378
+2024-09-28,17:00,5,7,BGSU,Old Dominion,False,,,,False,False,401643795
+2024-09-28,18:00,5,7,FIU,Louisiana Tech,False,,,,True,True,401640981
+2024-09-28,19:00,5,7,TROY,UL-Monroe,False,,,,True,False,401643796
+2024-09-28,19:00,5,7,Houston,Iowa State,True,FS1,cable_other,evening,True,False,401636881
+2024-09-28,19:00,5,7,North Texas,Tulsa,False,,,,True,False,401645336
+2024-09-28,19:00,5,7,Rice,Charlotte,False,,,,True,False,401645333
+2024-09-28,19:00,5,7,CLEM,Stanford,True,ESPN,espn,evening,True,False,401635561
+2024-09-28,19:30,5,7,Michigan State,Ohio State,False,,,,True,False,401628498
+2024-09-28,19:30,5,7,Memphis,Middle Tennessee,True,ESPNU,cable_other,evening,False,False,401641025
+2024-09-28,19:30,5,7,Penn State,Illinois,True,NBC,broadcast,evening,True,False,401628495
+2024-09-28,19:30,5,7,ALA,Georgia,True,ABC,broadcast,evening,True,False,401628374
+2024-09-28,19:45,5,7,LSU,South Alabama,False,,,,False,False,401628376
+2024-09-28,20:00,5,7,SMU,Florida State,False,,,,True,False,401635563
+2024-09-28,20:00,5,7,N. Mexico St.,NM,False,,,,False,False,401641035
+2024-09-28,20:00,5,7,Wyoming,AF,False,,,,True,False,401643718
+2024-09-28,20:00,5,7,Texas Tech,CIN,True,ESPN2,cable_other,evening,True,False,401636884
+2024-09-28,22:00,5,7,Boise,Washington State,True,FS1,cable_other,late,False,False,401643719
+2024-09-28,22:15,5,7,Utah,ARIZ,True,ESPN,espn,late,True,False,401636886
+2024-09-28,23:00,5,7,UCLA,Oregon,True,FOX,broadcast,late,True,False,401628500
+2024-10-03,19:00,6,5,TROY,Texas State,True,ESPN2,cable_other,evening,True,False,401643797
+2024-10-03,21:00,6,5,UTEP,Sam Houston St.,False,,,,True,False,401641029
+2024-10-04,19:00,6,6,Kennesaw St.,Jacksonville St.,False,,,,True,False,401641001
+2024-10-04,19:30,6,6,TCU,Houston,True,ESPN,espn,evening,True,False,401636891
+2024-10-04,21:00,6,6,UNLV,Syracuse,True,FS1,cable_other,late,False,False,401634779
+2024-10-04,21:00,6,6,Oregon,Michigan State,True,FOX,broadcast,late,True,False,401628506
+2024-10-05,12:00,6,7,North Carolina,Pittsburgh,True,ESPN2,cable_other,morning,True,False,401635572
+2024-10-05,12:00,6,7,N.C. State,Wake Forest,True,CW,cable_other,morning,True,False,401635638
+2024-10-05,12:00,6,7,Louisville,SMU,True,ESPN,espn,morning,True,False,401635571
+2024-10-05,12:00,6,7,Texas A&M,Missouri,True,ABC,broadcast,morning,True,False,401628383
+2024-10-05,12:00,6,7,Wisconsin,Purdue,True,BTN,cable_other,morning,True,False,401628509
+2024-10-05,12:00,6,7,Penn State,UCLA,True,FOX,broadcast,morning,True,False,401628510
+2024-10-05,12:00,6,7,Northern Illinois,UMASS,False,,,,False,False,401629044
+2024-10-05,12:00,6,7,Virginia,BC,False,,,,True,False,401635567
+2024-10-05,12:00,6,7,AF,Navy,True,CBS,broadcast,morning,False,False,401643722
+2024-10-05,12:00,6,7,Tulsa,Army,True,ESPNU,cable_other,morning,True,False,401645339
+2024-10-05,13:00,6,7,UAB,TULANE,False,,,,True,False,401645338
+2024-10-05,14:00,6,7,BALL,Western Michigan,False,,,,True,False,401644741
+2024-10-05,15:30,6,7,Georgia,AUB,True,ABC,broadcast,afternoon,True,False,401628381
+2024-10-05,15:30,6,7,Northwestern,Indiana,True,BTN,cable_other,afternoon,True,True,401628503
+2024-10-05,15:30,6,7,Ohio State,Iowa,True,CBS,broadcast,afternoon,True,False,401628504
+2024-10-05,15:30,6,7,Connecticut,Temple,False,,,,False,False,401629033
+2024-10-05,15:30,6,7,Stanford,Virginia Tech,False,,,,True,False,401635573
+2024-10-05,15:30,6,7,South Carolina,Mississippi,True,ESPN,espn,afternoon,True,False,401628382
+2024-10-05,15:30,6,7,Toledo,Miami (Ohio),False,,,,True,False,401644684
+2024-10-05,15:30,6,7,Akron,BGSU,False,,,,True,False,401644740
+2024-10-05,15:30,6,7,MARSHALL,APP ST,False,,,,True,False,401643799
+2024-10-05,15:30,6,7,Charlotte,ECU,True,ESPNU,cable_other,afternoon,True,False,401645340
+2024-10-05,16:00,6,7,Nebraska,Rutgers,True,FS1,cable_other,afternoon,True,False,401628508
+2024-10-05,16:00,6,7,Oklahoma State,West Virginia,True,ESPN2,cable_other,afternoon,True,False,401636890
+2024-10-05,16:15,6,7,Vanderbilt,ALA,False,,,,True,False,401628384
+2024-10-05,18:30,6,7,Oregon State,Colorado St.,True,CW,cable_other,evening,False,False,401643724
+2024-10-05,19:00,6,7,UL-Monroe,J. Madison,True,ESPNU,cable_other,evening,True,False,401643801
+2024-10-05,19:00,6,7,Boise,Utah State,True,FS2,cable_other,evening,True,False,401643723
+2024-10-05,19:00,6,7,C CAR,Old Dominion,False,,,,True,False,401643798
+2024-10-05,19:00,6,7,Southern Miss,UL-Lafayette,False,,,,True,False,401643802
+2024-10-05,19:00,6,7,ARK ST,South Alabama,False,,,,True,False,401643800
+2024-10-05,19:00,6,7,Florida State,CLEM,True,ESPN,espn,evening,True,False,401635569
+2024-10-05,19:30,6,7,ARK,Tennessee,True,ABC,broadcast,evening,True,False,401628379
+2024-10-05,19:30,6,7,Washington,Michigan,True,NBC,broadcast,evening,True,False,401628505
+2024-10-05,19:30,6,7,Iowa State,BAY,True,FOX,broadcast,evening,True,False,401636889
+2024-10-05,19:30,6,7,Minnesota,USC,True,BTN,cable_other,evening,True,False,401628507
+2024-10-05,19:30,6,7,San Jose State,Nevada,True,truTV,cable_other,evening,True,False,401643726
+2024-10-05,19:45,6,7,FLA,UCF,False,,,,False,False,401628380
+2024-10-05,20:00,6,7,San Diego State,Hawaii,False,,,,True,False,401643725
+2024-10-05,20:00,6,7,Georgia Tech,Duke,False,,,,True,False,401635570
+2024-10-05,20:00,6,7,Arizona St.,KANSAS,True,ESPN2,cable_other,evening,True,False,401636888
+2024-10-05,22:30,6,7,Cal,Miami,True,ESPN,espn,late,True,False,401635568
+2024-10-05,23:00,6,7,ARIZ,Texas Tech,True,FOX,broadcast,late,True,False,401636887
+2024-10-08,19:00,7,3,Liberty,FIU,False,,,,True,False,401640982
+2024-10-09,19:30,7,4,Jacksonville St.,N. Mexico St.,True,ESPN2,cable_other,evening,True,False,401641002
+2024-10-10,19:30,7,5,J. Madison,C CAR,True,ESPN2,cable_other,evening,True,False,401643803
+2024-10-10,20:00,7,5,Western Kentucky,UTEP,True,ESPNU,cable_other,evening,True,False,401641030
+2024-10-10,20:00,7,5,Louisiana Tech,Middle Tennessee,False,,,,True,False,401641009
+2024-10-11,20:00,7,6,Maryland,Northwestern,True,FS1,cable_other,evening,True,False,401628513
+2024-10-11,21:00,7,6,Utah State,UNLV,False,,,,True,False,401643733
+2024-10-11,22:30,7,6,Arizona St.,Utah,True,ESPN,espn,late,True,False,401636892
+2024-10-12,12:00,7,7,Rutgers,Wisconsin,True,BTN,cable_other,morning,True,False,401628517
+2024-10-12,12:00,7,7,UMASS,Missouri,True,ESPN2,cable_other,morning,False,False,401628389
+2024-10-12,12:00,7,7,Kent State,BALL,False,,,,True,False,401644743
+2024-10-12,12:00,7,7,Iowa,Washington,True,FOX,broadcast,morning,True,False,401628512
+2024-10-12,12:00,7,7,ALA,South Carolina,True,ABC,broadcast,morning,True,False,401628385
+2024-10-12,12:00,7,7,BUF,Toledo,True,ESPNU,cable_other,morning,True,False,401644745
+2024-10-12,12:00,7,7,Army,UAB,False,,,,True,False,401645342
+2024-10-12,12:00,7,7,North Carolina,Georgia Tech,True,CW,cable_other,morning,True,False,401635577
+2024-10-12,12:00,7,7,Wake Forest,CLEM,True,ESPN,espn,morning,True,False,401635576
+2024-10-12,14:00,7,7,E. Michigan,Miami (Ohio),False,,,,True,False,401644685
+2024-10-12,15:30,7,7,BGSU,Northern Illinois,False,,,,True,False,401644744
+2024-10-12,15:30,7,7,UCF,CIN,True,ESPN2,cable_other,afternoon,True,False,401636895
+2024-10-12,15:30,7,7,Illinois,Purdue,True,FS1,cable_other,afternoon,True,False,401628511
+2024-10-12,15:30,7,7,Notre Dame,Stanford,True,NBC,broadcast,afternoon,False,False,401628981
+2024-10-12,15:30,7,7,Oklahoma,Texas,True,ABC,broadcast,afternoon,True,True,401628390
+2024-10-12,15:30,7,7,Georgia St.,Old Dominion,False,,,,True,False,401643805
+2024-10-12,15:30,7,7,Wyoming,San Diego State,False,,,,True,False,401643732
+2024-10-12,15:30,7,7,USC,Penn State,True,CBS,broadcast,afternoon,True,False,401628516
+2024-10-12,15:30,7,7,Virginia,Louisville,False,,,,True,False,401635578
+2024-10-12,15:30,7,7,USF,Memphis,False,,,,True,True,401645341
+2024-10-12,15:30,7,7,Colorado St.,San Jose State,True,truTV,cable_other,afternoon,True,False,401643729
+2024-10-12,15:30,7,7,Western Michigan,Akron,False,,,,True,False,401644742
+2024-10-12,15:30,7,7,Pittsburgh,Cal,True,ESPN,espn,afternoon,True,False,401635575
+2024-10-12,16:00,7,7,BYU,ARIZ,True,FOX,broadcast,afternoon,True,False,401636893
+2024-10-12,16:00,7,7,C. Mich.,Ohio,True,ESPNU,cable_other,afternoon,True,False,401644746
+2024-10-12,16:15,7,7,Georgia,Mississippi State,False,,,,True,False,401628386
+2024-10-12,17:00,7,7,UL-Monroe,Southern Miss,False,,,,True,False,401643807
+2024-10-12,19:00,7,7,Rice,UTSA,False,,,,True,False,401645344
+2024-10-12,19:00,7,7,Tennessee,FLA,True,ESPN,espn,evening,True,False,401628391
+2024-10-12,19:00,7,7,Florida Atlantic,North Texas,True,ESPN2,cable_other,evening,True,False,401645343
+2024-10-12,19:00,7,7,NM,AF,True,truTV,cable_other,evening,True,False,401643727
+2024-10-12,19:00,7,7,Fresno State,Washington State,True,FS1,cable_other,evening,False,False,401643730
+2024-10-12,19:00,7,7,Texas State,ARK ST,False,,,,True,False,401643808
+2024-10-12,19:30,7,7,LSU,Mississippi,True,ABC,broadcast,evening,True,False,401628388
+2024-10-12,19:30,7,7,UL-Lafayette,APP ST,False,,,,True,False,401643806
+2024-10-12,19:30,7,7,Nevada,Oregon State,False,,,,False,False,401643731
+2024-10-12,19:30,7,7,Oregon,Ohio State,True,NBC,broadcast,evening,True,False,401628515
+2024-10-12,19:45,7,7,Kentucky,Vanderbilt,False,,,,True,False,401628387
+2024-10-12,20:00,7,7,Georgia Southern,MARSHALL,True,ESPNU,cable_other,evening,True,False,401643804
+2024-10-12,20:00,7,7,N.C. State,Syracuse,False,,,,True,False,401635574
+2024-10-12,20:00,7,7,West Virginia,Iowa State,True,FOX,broadcast,evening,True,False,401636896
+2024-10-12,21:00,7,7,UCLA,Minnesota,True,BTN,cable_other,late,True,False,401628514
+2024-10-12,22:15,7,7,Colorado,Kansas State,True,ESPN,espn,late,True,False,401636894
+2024-10-12,23:00,7,7,Hawaii,Boise,False,,,,True,False,401643728
+2024-10-15,19:30,8,3,South Alabama,TROY,True,ESPN2,cable_other,evening,True,False,401643809
+2024-10-15,20:00,8,3,Middle Tennessee,Kennesaw St.,False,,,,True,False,401641019
+2024-10-15,21:00,8,3,N. Mexico St.,Louisiana Tech,True,ESPNU,cable_other,late,True,False,401641010
+2024-10-16,19:00,8,4,Sam Houston St.,Western Kentucky,True,ESPN2,cable_other,evening,True,False,401641038
+2024-10-16,21:00,8,4,UTEP,FIU,False,,,,True,False,401640983
+2024-10-17,19:00,8,5,MARSHALL,Georgia St.,True,ESPN2,cable_other,evening,True,False,401643810
+2024-10-17,19:30,8,5,Virginia Tech,BC,True,ESPN,espn,evening,True,False,401634768
+2024-10-18,19:00,8,6,Duke,Florida State,True,ESPN,espn,late,True,False,401634769
+2024-10-18,20:00,8,6,Purdue,Oregon,True,FOX,broadcast,evening,True,False,401628523
+2024-10-18,22:15,8,6,BYU,Oklahoma State,True,ESPN,espn,late,True,False,401636898
+2024-10-18,22:30,8,6,Nevada,Fresno State,False,,,,True,False,401643735
+2024-10-19,12:00,8,7,Connecticut,Wake Forest,False,,,,False,False,401629034
+2024-10-19,12:00,8,7,Missouri,AUB,True,ESPN,espn,morning,True,False,401628395
+2024-10-19,12:00,8,7,CIN,Arizona St.,False,,,,True,False,401636899
+2024-10-19,12:00,8,7,Northwestern,Wisconsin,True,BTN,cable_other,morning,True,True,401628522
+2024-10-19,12:00,8,7,Indiana,Nebraska,True,FOX,broadcast,morning,True,False,401628519
+2024-10-19,12:00,8,7,CLEM,Virginia,False,,,,True,False,401635588
+2024-10-19,12:00,8,7,Rutgers,UCLA,True,FS1,cable_other,morning,True,False,401628524
+2024-10-19,12:00,8,7,Louisville,Miami,True,ABC,broadcast,morning,True,False,401635589
+2024-10-19,12:00,8,7,Army,ECU,True,ESPN2,cable_other,morning,True,False,401645346
+2024-10-19,12:00,8,7,C CAR,UL-Lafayette,True,ESPNU,cable_other,morning,True,False,401643811
+2024-10-19,12:45,8,7,Oklahoma,South Carolina,False,,,,True,False,401628396
+2024-10-19,14:00,8,7,Temple,Tulsa,False,,,,True,False,401645351
+2024-10-19,14:00,8,7,E. Michigan,C. Mich.,False,,,,True,False,401644750
+2024-10-19,15:30,8,7,Tennessee,ALA,True,ABC,broadcast,afternoon,True,False,401628397
+2024-10-19,15:30,8,7,Washington State,Hawaii,True,CW,cable_other,afternoon,False,False,401643736
+2024-10-19,15:30,8,7,Miami (Ohio),Ohio,False,,,,True,False,401644686
+2024-10-19,15:30,8,7,BUF,Western Michigan,False,,,,True,False,401644749
+2024-10-19,15:30,8,7,Northern Illinois,Toledo,False,,,,True,False,401644751
+2024-10-19,15:30,8,7,USF,UAB,False,,,,True,False,401645345
+2024-10-19,15:30,8,7,Old Dominion,Texas State,False,,,,True,False,401643813
+2024-10-19,15:30,8,7,Navy,Charlotte,False,,,,True,False,401645347
+2024-10-19,15:30,8,7,UTSA,Florida Atlantic,False,,,,True,False,401645348
+2024-10-19,15:30,8,7,Georgia Tech,Notre Dame,True,ESPN,espn,afternoon,False,True,401628982
+2024-10-19,15:30,8,7,Illinois,Michigan,True,CBS,broadcast,afternoon,True,False,401628518
+2024-10-19,15:30,8,7,BGSU,Kent State,False,,,,True,False,401644748
+2024-10-19,15:30,8,7,TULANE,Rice,False,,,,True,False,401645350
+2024-10-19,15:30,8,7,Cal,N.C. State,False,,,,True,False,401635587
+2024-10-19,15:30,8,7,KANSAS,Houston,False,,,,True,True,401636901
+2024-10-19,16:00,8,7,San Jose State,Wyoming,False,,,,True,False,401643738
+2024-10-19,16:00,8,7,Maryland,USC,True,FS1,cable_other,afternoon,True,False,401628521
+2024-10-19,16:00,8,7,ARIZ,Colorado,True,FOX,broadcast,afternoon,True,False,401636897
+2024-10-19,16:00,8,7,Utah State,NM,True,truTV,cable_other,afternoon,True,False,401643737
+2024-10-19,16:00,8,7,Georgia Southern,J. Madison,False,,,,True,False,401643812
+2024-10-19,16:00,8,7,Texas Tech,BAY,True,ESPN2,cable_other,afternoon,True,False,401636902
+2024-10-19,16:15,8,7,Mississippi State,Texas A&M,False,,,,True,False,401628394
+2024-10-19,19:00,8,7,Southern Miss,ARK ST,False,,,,True,False,401643814
+2024-10-19,19:00,8,7,ARK,LSU,True,ESPN,espn,evening,True,False,401628392
+2024-10-19,19:00,8,7,Vanderbilt,BALL,False,,,,False,False,401628399
+2024-10-19,19:30,8,7,Texas,Georgia,True,ABC,broadcast,evening,True,False,401628398
+2024-10-19,19:30,8,7,Iowa State,UCF,True,FS1,cable_other,evening,True,False,401636900
+2024-10-19,19:30,8,7,Memphis,North Texas,True,ESPNU,cable_other,evening,True,False,401645349
+2024-10-19,19:30,8,7,West Virginia,Kansas State,True,FOX,broadcast,evening,True,False,401636904
+2024-10-19,19:30,8,7,Michigan State,Iowa,True,NBC,broadcast,evening,True,False,401628520
+2024-10-19,19:45,8,7,FLA,Kentucky,False,,,,True,False,401628393
+2024-10-19,20:00,8,7,Stanford,SMU,False,,,,True,False,401635590
+2024-10-19,20:00,8,7,AF,Colorado St.,False,,,,True,False,401643734
+2024-10-19,22:00,8,7,Oregon State,UNLV,True,CW,cable_other,late,False,False,401643739
+2024-10-19,22:30,8,7,Utah,TCU,True,ESPN,espn,late,True,False,401636903
+2024-10-22,19:30,9,3,FIU,Sam Houston St.,True,ESPNU,cable_other,evening,True,True,401640984
+2024-10-22,20:00,9,3,Louisiana Tech,UTEP,False,,,,True,False,401641011
+2024-10-23,19:00,9,4,Kennesaw St.,Liberty,False,,,,True,False,401640993
+2024-10-23,19:30,9,4,Jacksonville St.,Middle Tennessee,True,ESPN2,cable_other,evening,True,False,401641003
+2024-10-24,19:00,9,5,Old Dominion,Georgia Southern,True,ESPN2,cable_other,evening,True,False,401643815
+2024-10-24,19:30,9,5,Pittsburgh,Syracuse,True,ESPN,espn,evening,True,False,401634770
+2024-10-25,19:30,9,6,BC,Louisville,True,ESPN2,cable_other,evening,True,False,401634771
+2024-10-25,22:30,9,6,UNLV,Boise,False,,,,True,False,401643740
+2024-10-25,23:00,9,6,USC,Rutgers,True,FOX,broadcast,late,True,False,401628532
+2024-10-26,12:00,9,7,Ohio,BUF,False,,,,True,False,401644755
+2024-10-26,12:00,9,7,Navy,Notre Dame,True,ABC,broadcast,morning,False,True,401628983
+2024-10-26,12:00,9,7,Memphis,Charlotte,True,ESPNU,cable_other,morning,True,False,401645353
+2024-10-26,12:00,9,7,Virginia Tech,Georgia Tech,False,,,,True,False,401635597
+2024-10-26,12:00,9,7,Mississippi,Oklahoma,True,ESPN,espn,morning,True,False,401628402
+2024-10-26,12:00,9,7,Virginia,North Carolina,True,CW,cable_other,morning,True,False,401635598
+2024-10-26,12:00,9,7,Indiana,Washington,True,BTN,cable_other,morning,True,False,401628526
+2024-10-26,12:00,9,7,North Texas,TULANE,True,ESPN2,cable_other,morning,True,False,401645354
+2024-10-26,12:00,9,7,Ohio State,Nebraska,True,FOX,broadcast,morning,True,False,401628530
+2024-10-26,12:45,9,7,Mississippi State,ARK,False,,,,True,False,401628403
+2024-10-26,13:00,9,7,APP ST,Georgia St.,False,,,,True,False,401643816
+2024-10-26,14:00,9,7,Miami (Ohio),C. Mich.,False,,,,True,False,401644687
+2024-10-26,14:00,9,7,ECU,Temple,False,,,,True,False,401645352
+2024-10-26,15:30,9,7,Tulsa,UTSA,False,,,,True,False,401645355
+2024-10-26,15:30,9,7,UCF,BYU,True,ESPN,espn,afternoon,True,False,401636911
+2024-10-26,15:30,9,7,TCU,Texas Tech,True,FOX,broadcast,afternoon,True,False,401636910
+2024-10-26,15:30,9,7,BAY,Oklahoma State,False,,,,True,False,401636906
+2024-10-26,15:30,9,7,Stanford,Wake Forest,False,,,,True,False,401635599
+2024-10-26,15:30,9,7,Minnesota,Maryland,True,FS1,cable_other,afternoon,True,False,401628528
+2024-10-26,15:30,9,7,J. Madison,Southern Miss,False,,,,True,False,401643817
+2024-10-26,15:30,9,7,Toledo,BGSU,False,,,,True,False,401644754
+2024-10-26,15:30,9,7,Oregon,Illinois,True,CBS,broadcast,afternoon,True,False,401628525
+2024-10-26,15:30,9,7,ALA,Missouri,True,ABC,broadcast,afternoon,True,False,401628400
+2024-10-26,15:30,9,7,Connecticut,Rice,False,,,,False,False,401629035
+2024-10-26,15:30,9,7,Iowa,Northwestern,True,BTN,cable_other,afternoon,True,False,401628527
+2024-10-26,15:30,9,7,Akron,E. Michigan,False,,,,True,False,401644752
+2024-10-26,15:30,9,7,Western Michigan,Kent State,False,,,,True,False,401644756
+2024-10-26,15:30,9,7,BALL,Northern Illinois,False,,,,True,False,401644753
+2024-10-26,16:00,9,7,Cal,Oregon State,True,ESPN2,cable_other,afternoon,False,False,401635594
+2024-10-26,16:15,9,7,Vanderbilt,Texas,False,,,,True,False,401628405
+2024-10-26,17:00,9,7,South Alabama,UL-Monroe,False,,,,True,False,401643819
+2024-10-26,17:00,9,7,Colorado St.,NM,False,,,,True,False,401643741
+2024-10-26,19:00,9,7,Houston,Utah,False,,,,True,False,401636908
+2024-10-26,19:00,9,7,ARK ST,TROY,False,,,,True,False,401643818
+2024-10-26,19:00,9,7,Wyoming,Utah State,False,,,,True,False,401643745
+2024-10-26,19:00,9,7,Miami,Florida State,True,ESPN,espn,evening,True,False,401635596
+2024-10-26,19:00,9,7,ARIZ,West Virginia,True,FS1,cable_other,evening,True,False,401636905
+2024-10-26,19:30,9,7,Michigan,Michigan State,True,BTN,cable_other,evening,True,False,401628529
+2024-10-26,19:30,9,7,Wisconsin,Penn State,True,NBC,broadcast,evening,True,False,401628531
+2024-10-26,19:30,9,7,Texas A&M,LSU,True,ABC,broadcast,evening,True,False,401628404
+2024-10-26,19:45,9,7,Kentucky,AUB,False,,,,True,False,401628401
+2024-10-26,20:00,9,7,Kansas State,KANSAS,True,ESPN2,cable_other,evening,True,False,401636909
+2024-10-26,20:00,9,7,Fresno State,San Jose State,True,truTV,cable_other,evening,True,False,401643742
+2024-10-26,20:00,9,7,Duke,SMU,False,,,,True,False,401635595
+2024-10-26,22:15,9,7,Colorado,CIN,True,ESPN,espn,late,True,False,401636907
+2024-10-26,22:30,9,7,San Diego State,Washington State,False,,,,False,False,401643744
+2024-10-26,23:59,9,7,Hawaii,Nevada,False,,,,True,False,401643743
+2024-10-29,19:00,10,3,FIU,N. Mexico St.,False,,,,True,True,401640985
+2024-10-29,19:30,10,3,Texas State,UL-Lafayette,True,ESPN2,cable_other,evening,True,False,401643820
+2024-10-29,20:00,10,3,Sam Houston St.,Louisiana Tech,True,ESPNU,cable_other,evening,True,False,401641012
+2024-10-30,19:00,10,4,Liberty,Jacksonville St.,False,,,,True,False,401640994
+2024-10-30,19:30,10,4,Western Kentucky,Kennesaw St.,True,ESPN2,cable_other,evening,True,False,401641020
+2024-10-31,19:30,10,5,Charlotte,TULANE,True,ESPN,espn,evening,True,False,401645356
+2024-11-01,19:00,10,6,Connecticut,Georgia St.,False,,,,False,False,401629036
+2024-11-01,19:30,10,6,Florida Atlantic,USF,True,ESPN2,cable_other,evening,True,False,401645357
+2024-11-01,20:00,10,6,Boise,San Diego State,True,FS1,cable_other,evening,True,False,401643747
+2024-11-02,12:00,10,7,UTSA,Memphis,True,ESPN2,cable_other,morning,True,False,401645359
+2024-11-02,12:00,10,7,Miami,Duke,True,ABC,broadcast,morning,True,False,401635601
+2024-11-02,12:00,10,7,Army,AF,False,,,,False,False,401643746
+2024-11-02,12:00,10,7,Syracuse,Virginia Tech,False,,,,True,False,401635604
+2024-11-02,12:00,10,7,Akron,BUF,False,,,,True,False,401644757
+2024-11-02,12:00,10,7,ARK,Mississippi,True,ESPN,espn,morning,True,False,401628406
+2024-11-02,12:00,10,7,N.C. State,Stanford,False,,,,True,False,401635516
+2024-11-02,12:00,10,7,E. Michigan,Toledo,True,ESPNU,cable_other,morning,True,False,401644758
+2024-11-02,12:00,10,7,Illinois,Minnesota,True,FS1,cable_other,morning,True,False,401628533
+2024-11-02,12:00,10,7,Purdue,Northwestern,False,,,,True,False,401628538
+2024-11-02,12:00,10,7,Penn State,Ohio State,True,FOX,broadcast,morning,True,False,401628539
+2024-11-02,12:45,10,7,AUB,Vanderbilt,False,,,,True,False,401628407
+2024-11-02,14:30,10,7,UAB,Tulsa,False,,,,True,False,401645358
+2024-11-02,14:30,10,7,APP ST,Old Dominion,False,,,,True,False,401643821
+2024-11-02,15:30,10,7,Georgia,FLA,True,ABC,broadcast,afternoon,True,True,401628408
+2024-11-02,15:30,10,7,Michigan State,Indiana,False,,,,True,False,401628534
+2024-11-02,15:30,10,7,Michigan,Oregon,False,,,,True,False,401628536
+2024-11-02,15:30,10,7,Nebraska,UCLA,True,BTN,cable_other,afternoon,True,False,401628537
+2024-11-02,15:30,10,7,UCF,ARIZ,True,FS1,cable_other,afternoon,True,False,401636916
+2024-11-02,15:30,10,7,Houston,Kansas State,True,FOX,broadcast,afternoon,True,False,401636913
+2024-11-02,15:30,10,7,Florida State,North Carolina,False,,,,True,False,401635602
+2024-11-02,15:30,10,7,Oklahoma State,Arizona St.,False,,,,True,False,401636915
+2024-11-02,15:30,10,7,MARSHALL,UL-Monroe,False,,,,True,False,401643822
+2024-11-02,15:30,10,7,Iowa State,Texas Tech,True,ESPN,espn,afternoon,True,False,401636914
+2024-11-02,15:30,10,7,UTEP,Middle Tennessee,False,,,,True,False,401641026
+2024-11-02,16:00,10,7,TROY,C CAR,False,,,,True,False,401643824
+2024-11-02,16:00,10,7,Rice,Navy,True,ESPN2,cable_other,afternoon,True,False,401645360
+2024-11-02,16:00,10,7,NM,Wyoming,False,,,,True,False,401643750
+2024-11-02,16:15,10,7,Mississippi State,UMASS,False,,,,False,False,401628409
+2024-11-02,19:00,10,7,Fresno State,Hawaii,False,,,,True,False,401643749
+2024-11-02,19:30,10,7,CLEM,Louisville,True,ESPN,espn,evening,True,False,401635600
+2024-11-02,19:30,10,7,South Alabama,Georgia Southern,True,ESPNU,cable_other,evening,True,False,401643823
+2024-11-02,19:30,10,7,Washington,USC,True,BTN,cable_other,evening,True,False,401628540
+2024-11-02,19:30,10,7,South Carolina,Texas A&M,True,ABC,broadcast,evening,True,False,401628411
+2024-11-02,19:30,10,7,Iowa,Wisconsin,True,NBC,broadcast,evening,True,False,401628535
+2024-11-02,19:45,10,7,Tennessee,Kentucky,False,,,,True,False,401628412
+2024-11-02,20:00,10,7,Nevada,Colorado St.,False,,,,True,False,401643748
+2024-11-02,20:00,10,7,BAY,TCU,True,ESPN2,cable_other,evening,True,False,401636912
+2024-11-02,20:00,10,7,SMU,Pittsburgh,False,,,,True,False,401635627
+2024-11-05,19:30,11,3,C. Mich.,BGSU,True,ESPN2,cable_other,evening,True,False,401644760
+2024-11-05,20:00,11,3,BALL,Miami (Ohio),True,ESPN,espn,evening,True,False,401644688
+2024-11-06,19:00,11,4,Kent State,Ohio,True,ESPNU,cable_other,evening,True,False,401644761
+2024-11-06,19:00,11,4,Western Michigan,Northern Illinois,True,ESPN2,cable_other,evening,True,False,401644762
+2024-11-07,20:00,11,5,C CAR,APP ST,True,ESPN,espn,evening,True,False,401643825
+2024-11-07,20:00,11,5,ECU,Florida Atlantic,True,ESPN2,cable_other,evening,True,False,401645361
+2024-11-08,20:00,11,6,Wake Forest,Cal,False,,,,True,False,401634773
+2024-11-08,21:00,11,6,UCLA,Iowa,True,FOX,broadcast,late,True,False,401628542
+2024-11-08,21:00,11,6,Memphis,Rice,True,ESPN2,cable_other,late,True,False,401645362
+2024-11-08,22:30,11,6,San Diego State,NM,False,,,,True,False,401643754
+2024-11-09,12:00,11,7,BC,Syracuse,False,,,,True,False,401635606
+2024-11-09,12:00,11,7,CIN,West Virginia,False,,,,True,False,401636918
+2024-11-09,12:00,11,7,Rutgers,Minnesota,True,NBC,broadcast,morning,True,False,401628544
+2024-11-09,12:00,11,7,Texas,FLA,True,ABC,broadcast,morning,True,False,401628417
+2024-11-09,12:00,11,7,Georgia Tech,Miami,True,ESPN,espn,morning,True,False,401635609
+2024-11-09,12:00,11,7,Ohio State,Purdue,True,FOX,broadcast,morning,True,False,401628545
+2024-11-09,12:00,11,7,USF,Navy,True,ESPN2,cable_other,morning,True,False,401645363
+2024-11-09,12:00,11,7,UL-Monroe,Texas State,True,ESPNU,cable_other,morning,True,False,401643828
+2024-11-09,13:00,11,7,Middle Tennessee,Liberty,False,,,,True,False,401640995
+2024-11-09,14:30,11,7,UAB,Connecticut,False,,,,False,False,401629037
+2024-11-09,15:00,11,7,Southern Miss,MARSHALL,False,,,,True,False,401643829
+2024-11-09,15:30,11,7,Indiana,Michigan,True,CBS,broadcast,afternoon,True,False,401628541
+2024-11-09,15:30,11,7,Virginia Tech,CLEM,True,ESPN,espn,afternoon,True,False,401635607
+2024-11-09,15:30,11,7,J. Madison,Georgia St.,False,,,,True,False,401643826
+2024-11-09,15:30,11,7,Mississippi,Georgia,True,ABC,broadcast,afternoon,True,False,401628414
+2024-11-09,15:30,11,7,Oregon State,San Jose State,False,,,,False,False,401643755
+2024-11-09,15:30,11,7,N.C. State,Duke,False,,,,True,False,401635608
+2024-11-09,15:30,11,7,KANSAS,Iowa State,False,,,,True,True,401636919
+2024-11-09,15:30,11,7,North Texas,Army,True,ESPN2,cable_other,afternoon,True,False,401629045
+2024-11-09,16:00,11,7,Texas Tech,Colorado,True,FOX,broadcast,afternoon,True,False,401636921
+2024-11-09,16:00,11,7,TULANE,Temple,True,ESPNU,cable_other,afternoon,True,False,401645364
+2024-11-09,16:00,11,7,UTEP,Kennesaw St.,False,,,,True,False,401641021
+2024-11-09,16:15,11,7,Vanderbilt,South Carolina,False,,,,True,False,401628418
+2024-11-09,16:30,11,7,Louisiana Tech,Jacksonville St.,False,,,,True,False,401641004
+2024-11-09,17:00,11,7,UL-Lafayette,ARK ST,False,,,,True,False,401643827
+2024-11-09,18:00,11,7,N. Mexico St.,Western Kentucky,False,,,,True,False,401641036
+2024-11-09,19:00,11,7,Arizona St.,UCF,True,ESPN2,cable_other,evening,True,False,401636917
+2024-11-09,19:00,11,7,Tennessee,Mississippi State,True,ESPN,espn,evening,True,False,401628416
+2024-11-09,19:00,11,7,Oregon,Maryland,True,BTN,cable_other,evening,True,False,401628543
+2024-11-09,19:00,11,7,TCU,Oklahoma State,True,FS1,cable_other,evening,True,False,401636920
+2024-11-09,19:30,11,7,Notre Dame,Florida State,True,NBC,broadcast,evening,False,False,401628984
+2024-11-09,19:30,11,7,LSU,ALA,True,ABC,broadcast,evening,True,False,401628413
+2024-11-09,19:45,11,7,Missouri,Oklahoma,False,,,,True,False,401628415
+2024-11-09,20:00,11,7,Boise,Nevada,True,FOX,broadcast,evening,True,False,401643752
+2024-11-09,20:00,11,7,Pittsburgh,Virginia,False,,,,True,False,401635610
+2024-11-09,20:00,11,7,Penn State,Washington,False,,,,True,False,401628546
+2024-11-09,21:00,11,7,Hawaii,UNLV,False,,,,True,False,401643753
+2024-11-09,21:45,11,7,AF,Fresno State,False,,,,True,False,401643751
+2024-11-09,22:15,11,7,Utah,BYU,True,ESPN,espn,late,True,False,401636922
+2024-11-09,22:30,11,7,Washington State,Utah State,True,CW,cable_other,late,False,False,401643756
+2024-11-12,19:00,12,3,BGSU,Western Michigan,True,ESPN2,cable_other,evening,True,False,401644764
+2024-11-12,19:00,12,3,BUF,BALL,False,,,,True,False,401644763
+2024-11-12,19:00,12,3,Toledo,C. Mich.,True,ESPNU,cable_other,evening,True,False,401644765
+2024-11-13,19:00,12,4,Miami (Ohio),Kent State,True,ESPNU,cable_other,evening,True,False,401644689
+2024-11-13,19:00,12,4,Ohio,E. Michigan,True,ESPN2,cable_other,evening,True,False,401644767
+2024-11-13,19:00,12,4,Northern Illinois,Akron,False,,,,True,False,401644766
+2024-11-14,19:30,12,5,Tulsa,ECU,True,ESPN,espn,evening,True,False,401645365
+2024-11-15,20:00,12,6,UTSA,North Texas,True,ESPN2,cable_other,late,True,False,401645366
+2024-11-15,20:00,12,6,Colorado St.,Wyoming,False,,,,True,False,401643759
+2024-11-15,21:00,12,6,Washington,UCLA,True,FOX,broadcast,late,True,False,401628553
+2024-11-15,22:15,12,6,ARIZ,Houston,False,,,,True,False,401636923
+2024-11-16,12:00,12,7,Western Kentucky,Louisiana Tech,False,,,,True,False,401641013
+2024-11-16,12:00,12,7,Northwestern,Ohio State,True,BTN,cable_other,morning,True,True,401628550
+2024-11-16,12:00,12,7,ARK,Texas,True,ABC,broadcast,morning,True,False,401628419
+2024-11-16,12:00,12,7,Colorado,Utah,True,FOX,broadcast,morning,True,False,401636925
+2024-11-16,12:00,12,7,Navy,TULANE,True,ESPN2,cable_other,morning,True,False,401645370
+2024-11-16,12:00,12,7,UMASS,Liberty,False,,,,False,False,401629046
+2024-11-16,12:00,12,7,Pittsburgh,CLEM,True,ESPN,espn,morning,True,False,401635582
+2024-11-16,12:45,12,7,AUB,UL-Monroe,False,,,,False,False,401628426
+2024-11-16,13:00,12,7,MARSHALL,C CAR,False,,,,True,False,401643832
+2024-11-16,14:00,12,7,Temple,Florida Atlantic,False,,,,True,False,401645369
+2024-11-16,14:00,12,7,Jacksonville St.,FIU,False,,,,True,False,401640986
+2024-11-16,14:30,12,7,Illinois,Michigan State,False,,,,True,False,401628547
+2024-11-16,15:00,12,7,Cal,Syracuse,True,CW,cable_other,afternoon,True,False,401635581
+2024-11-16,15:00,12,7,Kennesaw St.,Sam Houston St.,False,,,,True,False,401641022
+2024-11-16,15:00,12,7,Utah State,Hawaii,False,,,,True,False,401643760
+2024-11-16,15:30,12,7,Notre Dame,Virginia,True,NBC,broadcast,afternoon,False,False,401628985
+2024-11-16,15:30,12,7,Purdue,Penn State,True,CBS,broadcast,afternoon,True,False,401628552
+2024-11-16,15:30,12,7,Charlotte,USF,False,,,,True,False,401645368
+2024-11-16,15:30,12,7,FLA,LSU,True,ABC,broadcast,afternoon,True,False,401628420
+2024-11-16,15:30,12,7,Stanford,Louisville,False,,,,True,False,401635517
+2024-11-16,15:30,12,7,SMU,BC,True,ESPN,espn,afternoon,True,False,401635580
+2024-11-16,15:30,12,7,AF,Oregon State,False,,,,False,False,401643757
+2024-11-16,16:00,12,7,West Virginia,BAY,True,ESPN2,cable_other,afternoon,True,False,401636929
+2024-11-16,16:00,12,7,USC,Nebraska,True,FOX,broadcast,afternoon,True,False,401628549
+2024-11-16,16:00,12,7,Old Dominion,J. Madison,True,ESPNU,cable_other,afternoon,True,False,401643833
+2024-11-16,16:00,12,7,Georgia Southern,TROY,False,,,,True,False,401643830
+2024-11-16,16:15,12,7,South Carolina,Missouri,False,,,,True,False,401628423
+2024-11-16,17:00,12,7,Georgia St.,ARK ST,False,,,,True,False,401643831
+2024-11-16,18:00,12,7,Maryland,Rutgers,True,FS1,cable_other,evening,True,False,401628548
+2024-11-16,19:00,12,7,San Jose State,Boise,False,,,,True,False,401643758
+2024-11-16,19:00,12,7,Kansas State,Arizona St.,True,ESPN,espn,evening,True,False,401636927
+2024-11-16,19:00,12,7,Texas State,Southern Miss,False,,,,True,False,401643835
+2024-11-16,19:00,12,7,UL-Lafayette,South Alabama,False,,,,True,False,401643834
+2024-11-16,19:30,12,7,Wisconsin,Oregon,True,NBC,broadcast,evening,True,False,401628551
+2024-11-16,19:30,12,7,Georgia,Tennessee,True,ABC + ESPNU,broadcast,evening,True,False,401628421
+2024-11-16,19:45,12,7,Texas A&M,N. Mexico St.,False,,,,False,False,401628424
+2024-11-16,20:00,12,7,North Carolina,Wake Forest,False,,,,True,False,401635583
+2024-11-16,20:00,12,7,Memphis,UAB,True,ESPN2,cable_other,evening,True,False,401645367
+2024-11-16,20:00,12,7,Iowa State,CIN,True,FOX,broadcast,evening,True,False,401636926
+2024-11-16,21:30,12,7,NM,Washington State,True,FS1,cable_other,late,False,False,401643761
+2024-11-16,22:15,12,7,BYU,KANSAS,True,ESPN,espn,late,True,False,401636924
+2024-11-16,22:30,12,7,UNLV,San Diego State,False,,,,True,False,401643762
+2024-11-19,19:00,13,3,Kent State,Akron,False,,,,True,False,401644769
+2024-11-19,19:30,13,3,C. Mich.,Western Michigan,True,ESPN2,cable_other,evening,True,False,401644770
+2024-11-19,20:00,13,3,Miami (Ohio),Northern Illinois,True,ESPN,espn,evening,True,False,401644690
+2024-11-20,19:00,13,4,E. Michigan,BUF,True,ESPNU,cable_other,evening,True,False,401644772
+2024-11-20,19:00,13,4,Toledo,Ohio,True,ESPN2,cable_other,evening,True,False,401644773
+2024-11-21,19:30,13,5,Georgia Tech,N.C. State,True,ESPN,espn,evening,True,False,401634772
+2024-11-22,19:00,13,6,UTSA,Temple,True,ESPN2,cable_other,evening,True,False,401645374
+2024-11-22,20:00,13,6,Michigan State,Purdue,True,FOX,broadcast,evening,True,False,401628558
+2024-11-22,22:00,13,6,San Jose State,UNLV,False,,,,True,False,401643767
+2024-11-23,12:00,13,7,FLA,Mississippi,True,ABC,broadcast,morning,True,False,401628429
+2024-11-23,12:00,13,7,Ohio State,Indiana,True,FOX,broadcast,morning,True,False,401628555
+2024-11-23,12:00,13,7,Maryland,Iowa,True,BTN,cable_other,morning,True,False,401628556
+2024-11-23,12:00,13,7,Rutgers,Illinois,False,,,,True,False,401628554
+2024-11-23,12:00,13,7,BC,North Carolina,False,,,,True,False,401635612
+2024-11-23,12:00,13,7,Miami,Wake Forest,True,ESPN,espn,morning,True,False,401635618
+2024-11-23,12:00,13,7,Virginia,SMU,True,ESPN2,cable_other,morning,True,False,401635619
+2024-11-23,12:00,13,7,Syracuse,Connecticut,False,,,,False,False,401635518
+2024-11-23,12:00,13,7,Jacksonville St.,Sam Houston St.,False,,,,True,False,401641005
+2024-11-23,12:45,13,7,Georgia,UMASS,False,,,,False,False,401628430
+2024-11-23,13:00,13,7,Tennessee,UTEP,False,,,,False,False,401628435
+2024-11-23,13:00,13,7,Liberty,Western Kentucky,False,,,,True,False,401640996
+2024-11-23,14:00,13,7,UAB,Rice,False,,,,True,False,401645373
+2024-11-23,14:00,13,7,BALL,BGSU,False,,,,True,False,401644774
+2024-11-23,14:30,13,7,APP ST,J. Madison,False,,,,True,False,401643836
+2024-11-23,14:30,13,7,Middle Tennessee,N. Mexico St.,False,,,,True,False,401641027
+2024-11-23,15:00,13,7,TCU,ARIZ,False,,,,True,False,401636935
+2024-11-23,15:00,13,7,Kennesaw St.,FIU,False,,,,True,False,401640987
+2024-11-23,15:00,13,7,Southern Miss,South Alabama,False,,,,True,False,401643841
+2024-11-23,15:00,13,7,Florida Atlantic,Charlotte,False,,,,True,False,401645371
+2024-11-23,15:00,13,7,ARK ST,UL-Monroe,False,,,,True,False,401643839
+2024-11-23,15:30,13,7,USF,Tulsa,False,,,,True,False,401645375
+2024-11-23,15:30,13,7,C CAR,Georgia Southern,False,,,,True,False,401643837
+2024-11-23,15:30,13,7,Utah State,San Diego State,False,,,,True,False,401643766
+2024-11-23,15:30,13,7,Nebraska,Wisconsin,True,BTN,cable_other,afternoon,True,False,401628560
+2024-11-23,15:30,13,7,Minnesota,Penn State,False,,,,True,False,401628559
+2024-11-23,15:30,13,7,Michigan,Northwestern,True,FS1,cable_other,afternoon,True,False,401628557
+2024-11-23,15:30,13,7,Texas,Kentucky,True,ABC,broadcast,afternoon,True,False,401628436
+2024-11-23,15:30,13,7,North Texas,ECU,False,,,,True,False,401645372
+2024-11-23,15:30,13,7,KANSAS,Colorado,True,FOX,broadcast,afternoon,True,True,401636932
+2024-11-23,15:30,13,7,Cal,Stanford,False,,,,True,False,401635613
+2024-11-23,15:30,13,7,Oklahoma State,Texas Tech,False,,,,True,False,401636934
+2024-11-23,15:30,13,7,West Virginia,UCF,True,ESPNU,cable_other,afternoon,True,False,401636937
+2024-11-23,15:30,13,7,Arizona St.,BYU,True,ESPN,espn,afternoon,True,False,401636930
+2024-11-23,16:00,13,7,ARK,Louisiana Tech,False,,,,False,False,401628427
+2024-11-23,16:00,13,7,Louisville,Pittsburgh,True,ESPN2,cable_other,afternoon,True,False,401635617
+2024-11-23,16:15,13,7,Mississippi State,Missouri,False,,,,True,False,401628432
+2024-11-23,17:00,13,7,UL-Lafayette,TROY,False,,,,True,False,401643840
+2024-11-23,19:00,13,7,Wyoming,Boise,False,,,,True,False,401643764
+2024-11-23,19:00,13,7,Oregon State,Washington State,True,CW,cable_other,evening,True,False,401628572
+2024-11-23,19:00,13,7,Notre Dame,Army,True,NBC,broadcast,evening,False,True,401640959
+2024-11-23,19:00,13,7,Texas State,Georgia St.,False,,,,True,False,401643842
+2024-11-23,19:00,13,7,Houston,BAY,True,FS1,cable_other,evening,True,False,401636931
+2024-11-23,19:30,13,7,Utah,Iowa State,True,FOX,broadcast,evening,True,False,401636936
+2024-11-23,19:30,13,7,AUB,Texas A&M,True,ESPN,espn,evening,True,False,401628428
+2024-11-23,19:30,13,7,Old Dominion,MARSHALL,True,ESPNU,cable_other,evening,True,False,401643838
+2024-11-23,19:30,13,7,Oklahoma,ALA,True,ABC,broadcast,evening,True,False,401628433
+2024-11-23,19:45,13,7,LSU,Vanderbilt,False,,,,True,False,401628431
+2024-11-23,20:00,13,7,Duke,Virginia Tech,False,,,,True,False,401635615
+2024-11-23,20:00,13,7,Kansas State,CIN,True,ESPN2,cable_other,evening,True,False,401636933
+2024-11-23,22:30,13,7,UCLA,USC,True,NBC,broadcast,late,True,False,401628561
+2024-11-23,22:30,13,7,Fresno State,Colorado St.,False,,,,True,False,401643765
+2024-11-23,22:30,13,7,Nevada,AF,True,FS1,cable_other,late,True,False,401643763
+2024-11-26,19:00,14,3,BUF,Kent State,False,,,,True,False,401644776
+2024-11-26,19:00,14,3,Akron,Toledo,True,ESPN2,cable_other,evening,True,False,401644775
+2024-11-28,19:30,14,5,TULANE,Memphis,True,ESPN,espn,evening,True,False,401645376
+2024-11-29,12:00,14,6,BGSU,Miami (Ohio),True,ESPNU,cable_other,morning,True,False,401644691
+2024-11-29,12:00,14,6,ECU,Navy,True,ESPN,espn,morning,True,False,401645379
+2024-11-29,12:00,14,6,Ohio,BALL,False,,,,True,False,401644777
+2024-11-29,12:00,14,6,Boise,Oregon State,True,FOX,broadcast,morning,False,False,401643769
+2024-11-29,12:00,14,6,Colorado,Oklahoma State,True,ABC,broadcast,morning,True,False,401636938
+2024-11-29,12:00,14,6,Wisconsin,Minnesota,True,CBS,broadcast,morning,True,False,401628568
+2024-11-29,15:30,14,6,Colorado St.,Utah State,False,,,,True,False,401643770
+2024-11-29,15:30,14,6,Mississippi,Mississippi State,True,ABC,broadcast,afternoon,True,False,401628442
+2024-11-29,15:30,14,6,Sam Houston St.,Liberty,False,,,,True,False,401640997
+2024-11-29,15:30,14,6,South Alabama,Texas State,False,,,,True,False,401643843
+2024-11-29,16:00,14,6,San Jose State,Stanford,False,,,,False,False,401635625
+2024-11-29,19:30,14,6,Iowa,Nebraska,True,NBC,broadcast,evening,True,False,401628562
+2024-11-29,19:30,14,6,Georgia,Georgia Tech,True,ABC,broadcast,evening,False,False,401628439
+2024-11-29,20:00,14,6,UCF,Utah,True,FOX,broadcast,evening,True,False,401636939
+2024-11-30,12:00,14,7,Kentucky,Louisville,False,,,,False,False,401628440
+2024-11-30,12:00,14,7,CLEM,South Carolina,True,ESPN,espn,morning,False,False,401628444
+2024-11-30,12:00,14,7,Northwestern,Illinois,True,BTN,cable_other,morning,True,True,401628563
+2024-11-30,12:00,14,7,Ohio State,Michigan,True,FOX,broadcast,morning,True,False,401628566
+2024-11-30,12:00,14,7,UMASS,Connecticut,False,,,,True,False,401629038
+2024-11-30,12:00,14,7,Wake Forest,Duke,False,,,,True,False,401635622
+2024-11-30,12:00,14,7,BAY,KANSAS,True,ESPN2,cable_other,morning,True,False,401636941
+2024-11-30,12:00,14,7,UL-Monroe,UL-Lafayette,True,ESPNU,cable_other,morning,True,False,401643848
+2024-11-30,12:00,14,7,Vanderbilt,Tennessee,True,ABC,broadcast,morning,True,False,401628446
+2024-11-30,12:00,14,7,Temple,North Texas,False,,,,True,False,401645381
+2024-11-30,12:00,14,7,Texas Tech,West Virginia,True,FS1,cable_other,morning,True,False,401636945
+2024-11-30,12:00,14,7,Army,UTSA,False,,,,True,False,401645378
+2024-11-30,13:30,14,7,Western Michigan,E. Michigan,False,,,,True,False,401644780
+2024-11-30,14:00,14,7,Rice,USF,False,,,,True,False,401645382
+2024-11-30,14:00,14,7,FIU,Middle Tennessee,False,,,,True,True,401640988
+2024-11-30,14:00,14,7,Georgia St.,C CAR,False,,,,True,False,401643845
+2024-11-30,14:00,14,7,TROY,Southern Miss,False,,,,True,False,401643849
+2024-11-30,15:00,14,7,ARK ST,Old Dominion,False,,,,True,False,401643847
+2024-11-30,15:00,14,7,BC,Pittsburgh,False,,,,True,False,401635620
+2024-11-30,15:30,14,7,Northern Illinois,C. Mich.,False,,,,True,False,401644779
+2024-11-30,15:30,14,7,ARIZ,Arizona St.,False,,,,True,False,401636940
+2024-11-30,15:30,14,7,Syracuse,Miami,True,ESPN,espn,afternoon,True,False,401635623
+2024-11-30,15:30,14,7,Missouri,ARK,False,,,,True,False,401628443
+2024-11-30,15:30,14,7,Charlotte,UAB,False,,,,True,False,401645377
+2024-11-30,15:30,14,7,Tulsa,Florida Atlantic,False,,,,True,False,401645380
+2024-11-30,15:30,14,7,ALA,AUB,True,ABC,broadcast,afternoon,True,False,401628437
+2024-11-30,15:30,14,7,USC,Notre Dame,False,,,,False,False,401628571
+2024-11-30,15:30,14,7,Michigan State,Rutgers,True,FS1,cable_other,afternoon,True,False,401628567
+2024-11-30,15:30,14,7,North Carolina,N.C. State,False,,,,True,False,401635624
+2024-11-30,15:30,14,7,Penn State,Maryland,False,,,,True,False,401628565
+2024-11-30,15:30,14,7,SMU,Cal,True,ESPN2,cable_other,afternoon,True,False,401635621
+2024-11-30,15:30,14,7,UCLA,Fresno State,False,,,,False,False,401628570
+2024-11-30,16:00,14,7,Louisiana Tech,Kennesaw St.,False,,,,True,False,401641014
+2024-11-30,16:00,14,7,N. Mexico St.,UTEP,False,,,,True,False,401641031
+2024-11-30,16:00,14,7,Western Kentucky,Jacksonville St.,True,ESPNU,cable_other,afternoon,True,False,401641006
+2024-11-30,18:00,14,7,CIN,TCU,False,,,,True,False,401636943
+2024-11-30,18:00,14,7,Georgia Southern,APP ST,False,,,,True,False,401643844
+2024-11-30,18:30,14,7,Washington State,Wyoming,True,CW,cable_other,evening,False,False,401643773
+2024-11-30,19:00,14,7,Florida State,FLA,True,ESPN2,cable_other,evening,False,False,401628438
+2024-11-30,19:00,14,7,LSU,Oklahoma,True,ESPN,espn,evening,True,False,401628441
+2024-11-30,19:00,14,7,Indiana,Purdue,True,FS1,cable_other,evening,True,False,401628564
+2024-11-30,19:30,14,7,Texas A&M,Texas,True,ABC,broadcast,evening,True,False,401628445
+2024-11-30,19:30,14,7,Iowa State,Kansas State,True,FOX,broadcast,evening,True,False,401636944
+2024-11-30,19:30,14,7,Oregon,Washington,True,NBC,broadcast,evening,True,False,401628569
+2024-11-30,20:00,14,7,Virginia Tech,Virginia,False,,,,True,False,401635640
+2024-11-30,20:00,14,7,J. Madison,MARSHALL,True,ESPNU,cable_other,evening,True,False,401643846
+2024-11-30,20:00,14,7,UNLV,Nevada,False,,,,True,False,401643772
+2024-11-30,22:15,14,7,BYU,Houston,True,ESPN,espn,late,True,False,401636942
+2024-11-30,22:30,14,7,San Diego State,AF,True,FS1,cable_other,late,True,False,401643768
+2024-11-30,23:00,14,7,Hawaii,NM,False,,,,True,False,401643771

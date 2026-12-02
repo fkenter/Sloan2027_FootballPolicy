@@ -1,0 +1,1 @@
+Downloaded 2026-11-28 23:10 UTC from https://github.com/sportsdataverse/cfbfastR-data (CollegeFootballData.com 2024 schedule).
